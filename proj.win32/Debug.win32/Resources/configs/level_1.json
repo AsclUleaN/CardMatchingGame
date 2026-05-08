@@ -1,0 +1,99 @@
+{
+  "levelId": 1,
+  "levelName": "Level 1",
+  "playfield": [
+    {
+      "suit": "hearts",
+      "face": "ace",
+      "position": { "x": 200, "y": 1200 }
+    },
+    {
+      "suit": "diamonds",
+      "face": "2",
+      "position": { "x": 400, "y": 1200 }
+    },
+    {
+      "suit": "clubs",
+      "face": "3",
+      "position": { "x": 600, "y": 1200 }
+    },
+    {
+      "suit": "spades",
+      "face": "4",
+      "position": { "x": 800, "y": 1200 }
+    },
+    {
+      "suit": "hearts",
+      "face": "5",
+      "position": { "x": 200, "y": 900 }
+    },
+    {
+      "suit": "diamonds",
+      "face": "6",
+      "position": { "x": 400, "y": 900 }
+    },
+    {
+      "suit": "clubs",
+      "face": "7",
+      "position": { "x": 600, "y": 900 }
+    },
+    {
+      "suit": "spades",
+      "face": "8",
+      "position": { "x": 800, "y": 900 }
+    },
+    {
+      "suit": "hearts",
+      "face": "9",
+      "position": { "x": 200, "y": 600 }
+    },
+    {
+      "suit": "diamonds",
+      "face": "10",
+      "position": { "x": 400, "y": 600 }
+    },
+    {
+      "suit": "clubs",
+      "face": "jack",
+      "position": { "x": 600, "y": 600 }
+    },
+    {
+      "suit": "spades",
+      "face": "queen",
+      "position": { "x": 800, "y": 600 }
+    }
+  ],
+  "stack": [
+    {
+      "suit": "hearts",
+      "face": "king",
+      "position": { "x": 200, "y": 300 }
+    },
+    {
+      "suit": "diamonds",
+      "face": "ace",
+      "position": { "x": 350, "y": 300 }
+    },
+    {
+      "suit": "clubs",
+      "face": "2",
+      "position": { "x": 500, "y": 300 }
+    },
+    {
+      "suit": "spades",
+      "face": "3",
+      "position": { "x": 650, "y": 300 }
+    },
+    {
+      "suit": "hearts",
+      "face": "4",
+      "position": { "x": 800, "y": 300 }
+    }
+  ],
+  "topCardPosition": { "x": 540, "y": 100 },
+  "cardSize": {
+    "width": 120,
+    "height": 180
+  },
+  "animationDuration": 200
+}

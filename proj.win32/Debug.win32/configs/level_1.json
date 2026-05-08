@@ -1,0 +1,24 @@
+{
+  "levelId": 1,
+  "difficulty": "easy",
+  "playfield": [
+    {
+      "suit": "hearts",
+      "face": "2",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    }
+  ],
+  "stack": [
+    {
+      "suit": "hearts",
+      "face": "A",
+      "position": {
+        "x": 200,
+        "y": 300
+      }
+    }
+  ]
+}

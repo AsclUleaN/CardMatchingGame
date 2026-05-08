@@ -1,0 +1,106 @@
+{
+  "levelId": 3,
+  "difficulty": "hard",
+  "playfield": [
+    {
+      "suit": "hearts",
+      "face": "5",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "hearts",
+      "face": "4",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "hearts",
+      "face": "3",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "9",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "8",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "7",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "K",
+      "position": {
+        "x": 780,
+        "y": 800
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "Q",
+      "position": {
+        "x": 780,
+        "y": 800
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "J",
+      "position": {
+        "x": 780,
+        "y": 800
+      }
+    }
+  ],
+  "stack": [
+    {
+      "suit": "spades",
+      "face": "2",
+      "position": {
+        "x": 200,
+        "y": 300
+      }
+    }
+  ],
+  "deck": [
+    {
+      "suit": "diamonds",
+      "face": "10",
+      "position": {
+        "x": 800,
+        "y": 300
+      }
+    },
+    {
+      "suit": "hearts",
+      "face": "6",
+      "position": {
+        "x": 800,
+        "y": 300
+      }
+    }
+  ]
+}

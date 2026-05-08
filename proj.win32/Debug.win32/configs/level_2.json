@@ -1,0 +1,88 @@
+{
+  "levelId": 2,
+  "difficulty": "medium",
+  "playfield": [
+    {
+      "suit": "hearts",
+      "face": "5",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "4",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "3",
+      "position": {
+        "x": 300,
+        "y": 1200
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "7",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    },
+    {
+      "suit": "spades",
+      "face": "6",
+      "position": {
+        "x": 540,
+        "y": 1000
+      }
+    },
+    {
+      "suit": "hearts",
+      "face": "9",
+      "position": {
+        "x": 780,
+        "y": 800
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "8",
+      "position": {
+        "x": 780,
+        "y": 800
+      }
+    }
+  ],
+  "stack": [
+    {
+      "suit": "hearts",
+      "face": "2",
+      "position": {
+        "x": 200,
+        "y": 300
+      }
+    },
+    {
+      "suit": "clubs",
+      "face": "10",
+      "position": {
+        "x": 200,
+        "y": 300
+      }
+    },
+    {
+      "suit": "diamonds",
+      "face": "4",
+      "position": {
+        "x": 200,
+        "y": 300
+      }
+    }
+  ]
+}

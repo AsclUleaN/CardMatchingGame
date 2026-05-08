@@ -1,0 +1,28 @@
+﻿# 引擎（不要上传）
+cocos2d/
+build/
+
+# Visual Studio 临时文件
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# 编译产物
+Debug/
+Release/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+
+# 其他平台工程（可选）
+proj.android/
+proj.ios_mac/
+proj.linux/
+
+# 本地 win32 临时文件
+proj.win32/.vs/
+proj.win32/Debug/
+proj.win32/Release/

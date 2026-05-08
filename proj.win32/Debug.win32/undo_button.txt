@@ -1,0 +1,50 @@
+# Undo Button Image Placeholder
+
+This file serves as a placeholder for the undo button image resource.
+
+## Required Files
+
+1. **undo_button_normal.png** - Normal state of the undo button
+2. **undo_button_pressed.png** - Pressed state of the undo button
+3. **undo_button_disabled.png** - Disabled state (when no operations to undo)
+
+## Image Specifications
+
+- Format: PNG with transparency
+- Recommended size: 100x100 pixels
+- Color mode: RGBA
+- Style: Should match the game's visual theme
+
+## Button States
+
+### Normal State
+- Default appearance when the button is enabled and not pressed
+- Should be visually clear and inviting to click
+
+### Pressed State
+- Appearance when the user is actively pressing the button
+- Typically slightly darker or with a pressed-down effect
+
+### Disabled State
+- Appearance when there are no operations to undo
+- Should be visually distinct (e.g., grayed out, lower opacity)
+- Indicates the button is not interactive
+
+## Placement
+
+The undo button should be placed in the Stack Area (手牌区域):
+- Position: Bottom-right corner of the stack area
+- Coordinates: Approximately (900, 50) in the 1080x2080 design resolution
+- Should not overlap with card positions
+
+## Alternative: Text-Based Button
+
+If image resources are not available, the implementation can fall back to:
+- Cocos2d-x UI Button with text label "撤销" or "UNDO"
+- Background color: Semi-transparent dark gray
+- Text color: White
+- Border: 2px solid white
+
+## Note
+
+Replace this placeholder with actual PNG images before deployment.

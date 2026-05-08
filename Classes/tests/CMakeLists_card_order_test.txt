@@ -1,0 +1,47 @@
+cmake_minimum_required(VERSION 3.10)
+project(CardOrderRandomnessBugTest)
+
+set(CMAKE_CXX_STANDARD 11)
+
+# Cocos2d-x setup
+set(COCOS2D_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/../../cocos2d)
+set(CLASSES_ROOT ${CMAKE_CURRENT_SOURCE_DIR}/..)
+
+include_directories(
+    ${COCOS2D_ROOT}
+    ${COCOS2D_ROOT}/cocos
+    ${COCOS2D_ROOT}/cocos/platform
+    ${COCOS2D_ROOT}/external
+    ${COCOS2D_ROOT}/external/win32-specific/gles/include/OGLES
+    ${CLASSES_ROOT}
+)
+
+# Source files
+set(TEST_SOURCES
+    CardOrderRandomnessBugTest.cpp
+    ${CLASSES_ROOT}/configs/loaders/LevelConfigLoader.cpp
+    ${CLASSES_ROOT}/configs/models/LevelConfig.cpp
+    ${CLASSES_ROOT}/configs/models/CardResConfig.cpp
+    ${CLASSES_ROOT}/services/GameModelFromLevelGenerator.cpp
+    ${CLASSES_ROOT}/models/GameModel.cpp
+    ${CLASSES_ROOT}/models/CardModel.cpp
+)
+
+# Create executable
+add_executable(CardOrderRandomnessBugTest ${TEST_SOURCES})
+
+# Link Cocos2d-x libraries (adjust path based on your build)
+if(WIN32)
+    target_link_libraries(CardOrderRandomnessBugTest
+        ${COCOS2D_ROOT}/build/lib/Debug/libcocos2d.lib
+    )
+else()
+    target_link_libraries(CardOrderRandomnessBugTest
+        ${COCOS2D_ROOT}/build/lib/Debug/libcocos2d.a
+    )
+endif()
+
+# Set output directory
+set_target_properties(CardOrderRandomnessBugTest PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}
+)

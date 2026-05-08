@@ -1,0 +1,43 @@
+# CMakeLists.txt for Level 3 Flip Animation Wrong Position Bug Test
+# 
+# This test explores the bug condition on unfixed code
+# Expected: Test fails for left and middle stacks (confirms bug exists)
+
+cmake_minimum_required(VERSION 3.10)
+project(Level3FlipAnimationWrongPositionBugTest)
+
+# Set C++ standard
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Cocos2d-x path (adjust if needed)
+set(COCOS2DX_ROOT_PATH ${CMAKE_CURRENT_SOURCE_DIR}/../../cocos2d)
+set(CMAKE_MODULE_PATH ${COCOS2DX_ROOT_PATH}/cmake/Modules/)
+
+# Include Cocos2d-x
+include(CocosBuildSet)
+add_subdirectory(${COCOS2DX_ROOT_PATH}/cocos ${CMAKE_CURRENT_BINARY_DIR}/cocos2d)
+
+# Test source files
+set(TEST_SRC
+    Level3FlipAnimationWrongPositionBugTest.cpp
+    ../models/CardModel.cpp
+    ../models/GameModel.cpp
+    ../views/PlayFieldView.cpp
+    ../views/CardView.cpp
+    ../configs/models/CardResConfig.cpp
+)
+
+# Test executable
+add_executable(Level3FlipAnimationWrongPositionBugTest ${TEST_SRC})
+
+# Link Cocos2d-x
+target_link_libraries(Level3FlipAnimationWrongPositionBugTest cocos2d)
+
+# Include directories
+target_include_directories(Level3FlipAnimationWrongPositionBugTest PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/..
+    ${COCOS2DX_ROOT_PATH}/cocos
+    ${COCOS2DX_ROOT_PATH}/cocos/platform
+    ${COCOS2DX_ROOT_PATH}/extensions
+)

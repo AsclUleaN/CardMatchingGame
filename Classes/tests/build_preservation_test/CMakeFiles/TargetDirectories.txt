@@ -1,0 +1,9 @@
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/CMakeFiles/DeckFlipNotWorkingBugTest.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/CMakeFiles/ALL_BUILD.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/CMakeFiles/ZERO_CHECK.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/engine/external/recast/CMakeFiles/recast.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/engine/external/tinyxml2/CMakeFiles/tinyxml2.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/engine/external/unzip/CMakeFiles/unzip.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/engine/external/flatbuffers/CMakeFiles/flatbuffers.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/engine/external/xxhash/CMakeFiles/xxhash.dir
+C:/Users/86185/Desktop/CardMatchingGame/Classes/tests/build_preservation_test/cocos/core/CMakeFiles/cocos2d.dir

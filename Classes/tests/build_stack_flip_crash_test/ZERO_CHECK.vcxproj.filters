@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\tests\build_stack_flip_crash_test\CMakeFiles\6c44e168449f9fee29a4d8b7edb18b35\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4F77C13D-5BC7-34F2-BCD8-B88BAA6FFEC6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

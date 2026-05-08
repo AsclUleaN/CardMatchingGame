@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\tests\DeckFlipNotWorkingBugTest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\controllers\StackController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\views\StackView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\views\DeckView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\views\CardView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\models\GameModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\models\CardModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\models\UndoModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\managers\UndoManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\configs\models\CardResConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\utils\AnimationUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\86185\Desktop\CardMatchingGame\Classes\tests\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A94C69AD-8F18-3082-BDE4-D86578FF4597}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
